@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Momentum App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="weather">
+        <span></span>
+        <span></span>
+    </div>
+
+    <main class="center-content">
+        <h1 id="clock">00:00:00</h1>
+        
+        <form class="hidden" id="login-form">
+            <input required maxlength="15" type="text" placeholder="What is your name?" />
+        </form>
+        <h2 id="greeting" class="hidden"></h2>
+
+        <form id="todo-form">
+            <input type="text" placeholder="Write a To Do and Press Enter" required />
+        </form>
+        <ul id="todo-list"></ul>
+    </main>
+
+    <div id="quote">
+        <span></span>
+        <span></span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
